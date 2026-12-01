@@ -83,7 +83,6 @@ export default function NewOrderPage() {
       <PageHeader
         eyebrow="Arrival"
         title="New order"
-        description="The server records the arrival time and places the order at the rear of the queue."
       />
 
       {error ? (

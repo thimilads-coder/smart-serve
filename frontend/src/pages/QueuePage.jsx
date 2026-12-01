@@ -32,7 +32,6 @@ export default function QueuePage() {
       <PageHeader
         eyebrow="FCFS"
         title="Order queue"
-        description="Position 1 is the front. Only that order can start. A newer pending order cannot pass an older one."
       >
         <StartNextButton disabled={!data?.orders?.length} onDone={reload} />
       </PageHeader>
@@ -46,11 +45,11 @@ export default function QueuePage() {
 
       {data ? (
         <>
-          <p className="note">
+          {/* <p className="note">
             {data.meta.structure}. Enqueue {data.meta.enqueue}, dequeue {data.meta.dequeue}, peek{' '}
             {data.meta.peek}. Cancel uses {data.meta.removal}. The queue is rebuilt from MySQL when the
             server starts. This demo expects one backend process.
-          </p>
+          </p> */}
           {data.orders.length ? (
             <div className="card-list">
               {data.orders.map((order) => (

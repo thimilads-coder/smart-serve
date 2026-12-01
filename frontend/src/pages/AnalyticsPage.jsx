@@ -18,7 +18,6 @@ export default function AnalyticsPage() {
       <PageHeader
         eyebrow="Review"
         title="Analytics"
-        description="Delay detection and estimate accuracy. Station balancing is not part of this build, so a newer order cannot jump the queue."
       >
         <button type="button" className="btn btn-ghost" onClick={reload}>
           Refresh
@@ -36,7 +35,7 @@ export default function AnalyticsPage() {
         <div className="stack">
           <section className="panel">
             <h2>Delays</h2>
-            <p className="note">{data.delays.rule}</p>
+            {/* <p className="note">{data.delays.rule}</p> */}
             {data.delays.orders.length ? (
               <div className="table-wrap">
                 <table>
@@ -73,7 +72,7 @@ export default function AnalyticsPage() {
                 <strong>{formatSignedMinutes(data.accuracy.averageErrorMinutes)}</strong>
               </p>
             </div>
-            <p className="note">{data.accuracy.formula}</p>
+            {/* <p className="note">{data.accuracy.formula}</p> */}
             <p className="quiet">
               {data.accuracy.sampleCount} completed {data.accuracy.sampleCount === 1 ? 'order' : 'orders'} in
               the average.

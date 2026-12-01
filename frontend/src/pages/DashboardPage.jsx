@@ -15,7 +15,6 @@ export default function DashboardPage() {
       <PageHeader
         eyebrow="Service pass"
         title="Dashboard"
-        description="Counts, the FCFS queue, and orders that have passed their estimate. This board refreshes every 5 seconds."
       >
         <button type="button" className="btn btn-ghost" onClick={reload}>
           Refresh
@@ -77,7 +76,7 @@ export default function DashboardPage() {
 
             <section className="panel">
               <h2>Delayed orders</h2>
-              <p className="note">{data.delayRule}</p>
+              {/* <p className="note">{data.delayRule}</p> */}
               {data.delayedOrders.length ? (
                 <div className="card-list">
                   {data.delayedOrders.map((order) => (

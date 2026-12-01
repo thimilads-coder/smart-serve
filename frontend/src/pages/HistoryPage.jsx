@@ -39,7 +39,6 @@ export default function HistoryPage() {
       <PageHeader
         eyebrow="Records"
         title="History"
-        description="Search uses a linear scan of the orders loaded into memory. Completed orders stay here with their actual preparation time."
       >
         <button type="button" className="btn btn-ghost" onClick={reload}>
           Refresh

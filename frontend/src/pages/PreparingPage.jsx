@@ -34,7 +34,6 @@ export default function PreparingPage() {
       <PageHeader
         eyebrow="Pass window"
         title="Preparing"
-        description="The clock below is a live view. The saved preparation time is calculated on the server when the order is completed."
       />
 
       {error || actionError ? (
